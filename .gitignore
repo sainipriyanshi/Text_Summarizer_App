@@ -1,0 +1,14 @@
+# Ignore local python/conda environments
+venv/
+.venv/
+env/
+
+# Ignore large model weights and local saves
+manual_save/
+*.safetensors
+*.bin
+*.pkl
+
+# Ignore operating system files
+.DS_Store
+Thumbs.db
